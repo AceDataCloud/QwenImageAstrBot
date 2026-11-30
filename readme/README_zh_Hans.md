@@ -71,4 +71,4 @@ Key 只发送到 `https://api.acedata.cloud`，重定向会被拒绝。插件仅
 
 官方 AstrBot `v4.28.2` 的隔离实例注册了两个工具。ChatUI 用 `qwen-image-3.0` 提交一次 `1024*1024` 图片任务，并通过 `qwen_image_get_task` 查询同一 task ID，没有再次生成。首次任务查询遇到短暂连接错误；仅重试只读查询后得到终态成功。最终 PNG 为 HTTP 200、`image/png`，解码尺寸 1024×1024。生成 trace 精确匹配一条成功的 `/qwen-image/images` 用量，实扣 0.283834 Credits；完成任务返回的原价为 0.315371 Credits。详见[脱敏证据](../tests/e2e-results.json)。这仍是本地 editable 安装；Cloud 审核、官方市场安装及市场安装后的首次调用尚未完成。
 
-`logo.png` 是未经修改的 128×128 [当前 Qwen Image 服务图标](https://cdn.acedata.cloud/eff9c34a52.png)，SHA-256 `75759f1b8ea00704cf425489363db1d8ff1c9174e28857008e9e75298e91d5f4`。
+`logo.png` 使用 Qwen Image MCP 登记的 192×192 QwenLM 品牌图。其 SHA-256 为 `20a1e4fe844e2007e9fb9ae16bff721304c12f07bb09629fd99649a3c20d2d2d`。 [QwenLM 图标源](https://avatars.githubusercontent.com/u/141221163?s=192&v=4) · [MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.AceDataCloud%2Fmcp-qwen-image/versions/latest)
